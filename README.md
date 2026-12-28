@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VIJI STUDIO
 
-## Getting Started
+A mobile-first, photo-led Next.js website for VIJI STUDIO in Madukkarai, Coimbatore.
 
-First, run the development server:
+## Run locally
 
-```bash
+```powershell
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```powershell
+npm run build
+npm run start
+```
 
-## Learn More
+The project uses the Next.js App Router and is compatible with Vercel deployment.
 
-To learn more about Next.js, take a look at the following resources:
+## Change the monthly gallery
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Put new photographs in `public/images/`.
+2. Add or edit entries in `public/gallery.json`.
+3. Keep each entry in this shape:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```json
+{
+  "src": "/images/my-photo.webp",
+  "alt": "Describe the photograph",
+  "category": "Portraits",
+  "title": "Portrait",
+  "size": "portrait"
+}
+```
 
-## Deploy on Vercel
+- `category` values should match one of: `Portraits`, `Couples`, `Family`, `Outdoor`, `Passport & ID`, or `Products`.
+- `size` can be `portrait`, `landscape`, or `square`.
+- Use WebP or AVIF when possible. Recommended sizes are approximately 1600px wide for hero images and 1200px wide for gallery images.
+- Optimise photographs before adding them: export moderate-quality WebP/AVIF files and keep large source files out of the public folder.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The gallery loads `/gallery.json` in the browser, so no component or CSS edit is required to replace monthly photographs.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Change written content
+
+Written studio content is stored in `src/data/content.json`. It includes:
+
+- About text and values
+- Services
+- Product names and descriptions
+- Package names, categories, inclusions and prices
+- Booking steps
+- Address and phone numbers
+
+The WhatsApp booking form is in `src/app/page.tsx`. It sends the name, phone, interest, preferred date and message to the studio WhatsApp number.
+
+## Content not provided by the source
+
+The source does not publish real package prices. It explicitly shows `Ask for today's price`.
+
+The source also says the studio email is coming soon. It does not provide an address, so only the published Google Maps address is included. The source portfolio and product pages are marked as placeholders, and should be replaced with the studio's original photography before launch.

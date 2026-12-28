@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Viji Studio | Wedding & Portrait Photography",
+  title: "VIJI STUDIO | Photography, Photo Printing & Personalised Gifts",
   description:
-    "Capturing weddings, portraits and meaningful moments with timeless photography.",
+    "Viji Studio in Madukkarai, Coimbatore - photography, photo printing, frames, albums and personalised gifts.",
 };
 
 export default function RootLayout({

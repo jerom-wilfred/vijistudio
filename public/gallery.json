@@ -1,0 +1,44 @@
+[
+  {
+    "src": "/images/studio-01.webp",
+    "alt": "Wedding couple framed photograph",
+    "category": "Couples",
+    "title": "Wedding Couple",
+    "size": "portrait"
+  },
+  {
+    "src": "/images/studio-02.webp",
+    "alt": "Outdoor wedding ceremony framed photograph",
+    "category": "Couples",
+    "title": "Wedding Ceremony",
+    "size": "landscape"
+  },
+  {
+    "src": "/images/studio-03.webp",
+    "alt": "Newly married couple walking through confetti",
+    "category": "Couples",
+    "title": "A Joyful Exit",
+    "size": "square"
+  },
+  {
+    "src": "/images/studio-04.webp",
+    "alt": "Bride and groom under a tree",
+    "category": "Couples",
+    "title": "Under the Trees",
+    "size": "portrait"
+  },
+  {
+    "src": "/images/studio-05.webp",
+    "alt": "Bride holding her wedding bouquet",
+    "category": "Portraits",
+    "title": "Bride Portrait",
+    "size": "square"
+  },
+  {
+    "src": "/images/studio-06.webp",
+    "alt": "Wedding guests raising glasses at the reception",
+    "category": "Family",
+    "title": "The Celebration",
+    "size": "landscape"
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "about": {
+    "story": "Welcome to VIJI STUDIO – where every moment matters. We are passionate about capturing beautiful memories and transforming them into timeless photographs, personalised gifts and creative keepsakes.",
+    "goal": "Our goal is to provide quality photography and printing services with professional finishing and affordable pricing.",
+    "promise": "Quality photography and printing with professional finishing and affordable pricing — that's what every customer gets.",
+    "values": [
+      "Quality photography",
+      "Professional finishing",
+      "Affordable pricing",
+      "Personalised to you"
+    ]
+  },
+  "services": [
+    {
+      "title": "Photography",
+      "subtitle": "Captured beautifully",
+      "description": "Professional photography for every occasion — portraits, couples, families, outdoor shoots, passport & ID and product photos.",
+      "items": [
+        "Individual portraits",
+        "Couple & pre-wedding",
+        "Family & baby",
+        "Outdoor shoots",
+        "Passport & ID photos",
+        "Product photography"
+      ]
+    },
+    {
+      "title": "Photo Frames",
+      "subtitle": "Made to hang & treasure",
+      "description": "Turn your favourite photos into beautiful wall and table frames. Choose the size, style and finish you love.",
+      "items": [
+        "Wall & table frames",
+        "Acrylic frames",
+        "Collage frames",
+        "Custom sizes"
+      ]
+    },
+    {
+      "title": "Personalised Gifts",
+      "subtitle": "Mugs, keychains and more",
+      "description": "We print your photos and words on gifts that people keep for years.",
+      "items": [
+        "Mug prints",
+        "Photo keychains",
+        "T-shirt printing",
+        "Word carving",
+        "Magazines",
+        "Polaroids"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Photo Frames",
+      "description": "Wall and table frames in many sizes and styles.",
+      "image": "/images/product-01.webp"
+    },
+    {
+      "title": "Magazine",
+      "description": "Your photos and story printed as a custom magazine.",
+      "image": "/images/product-02.webp"
+    },
+    {
+      "title": "Keychain",
+      "description": "Photo keychains — a small gift that stays with them.",
+      "image": "/images/product-03.webp"
+    },
+    {
+      "title": "Mug Prints",
+      "description": "Your favourite photo or message printed on a mug.",
+      "image": "/images/product-04.webp"
+    },
+    {
+      "title": "T-shirt Printing",
+      "description": "Custom T-shirts for couples, families, teams and events.",
+      "image": "/images/product-05.webp"
+    },
+    {
+      "title": "Acrylic Frames",
+      "description": "Glossy, modern acrylic photo frames with a premium look.",
+      "image": "/images/product-06.webp"
+    },
+    {
+      "title": "Word Carving",
+      "description": "Names and words carved into a keepsake you can display.",
+      "image": "/images/product-07.webp"
+    },
+    {
+      "title": "Album Printing",
+      "description": "Wedding, event and family albums with a professional finish.",
+      "image": "/images/product-08.webp"
+    },
+    {
+      "title": "Visiting Card",
+      "description": "Clean, sharp visiting cards printed for your business.",
+      "image": "/images/product-10.webp"
+    },
+    {
+      "title": "Flex Printing",
+      "description": "Banners and flex boards for shops, events and functions.",
+      "image": "/images/product-09.webp"
+    }
+  ],
+  "packages": [
+    {
+      "title": "Studio Classic",
+      "category": "Portraits & ID",
+      "price": "Ask for today's price",
+      "includes": [
+        "Indoor studio session",
+        "Professionally edited photos",
+        "Printed copies included",
+        "Passport / ID sizes on request"
+      ]
+    },
+    {
+      "title": "Moments",
+      "category": "Couple & family",
+      "price": "Ask for today's price",
+      "includes": [
+        "Indoor or outdoor session",
+        "Multiple outfits & setups",
+        "Edited high-resolution photos",
+        "One framed print",
+        "Soft copies on pen drive or link"
+      ]
+    },
+    {
+      "title": "Celebration",
+      "category": "Events & functions",
+      "price": "Ask for today's price",
+      "includes": [
+        "Event coverage",
+        "Candid & traditional photos",
+        "Premium album printing",
+        "Flex banner design available",
+        "Personalised gift add-ons"
+      ]
+    }
+  ],
+  "howItWorks": [
+    {
+      "title": "Book",
+      "description": "Message us on WhatsApp or fill the booking form."
+    },
+    {
+      "title": "Shoot",
+      "description": "We plan the look and capture your moments."
+    },
+    {
+      "title": "Edit",
+      "description": "Each photo is retouched with care."
+    },
+    {
+      "title": "Deliver",
+      "description": "Prints, frames, albums or gifts — ready to keep."
+    }
+  ],
+  "contact": {
+    "address": "Gokulam Complex, Marappalam, Madukkarai, Coimbatore – 641105",
+    "phones": ["90802 23628", "95973 93650"],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gokulam+Complex+Marappalam+Madukkarai+Coimbatore+641105",
+    "email": "Coming soon"
+  },
+  "unreadable": [
+    "Real package names, inclusions, packages and prices: only sample packages and “Ask for today's price” were readable.",
+    "Studio email address: not provided; source says “Coming soon”.",
+    "Monthly featured gallery: the source homepage uses featured content, but an editable monthly list was not provided.",
+    "Original studio photos: source pages mark some portfolio and product images as placeholders."
+  ]
+}
